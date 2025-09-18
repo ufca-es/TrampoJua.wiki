@@ -29,7 +29,5 @@ Os objetivos centrais do projeto incluem:
 
  - [Arquitetura e Módulos do Código](Arquitetura-e-Módulos-do-Código)
 
- - [Guia de Contribuição](Guia-de-Contribuição)
-
  - [Perguntas Frequentes](Perguntas-Frequentes)
 
