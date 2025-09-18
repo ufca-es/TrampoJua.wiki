@@ -1,7 +1,7 @@
 Guia de Instalação e Configuração
 
 - Passo 1: Clonar o Repositório
- - git clone [(https://github.com/ufca-es/TrampoJua.git)]
+ - git clone [https://github.com/ufca-es/TrampoJua.git]
  - cd [nome-do-repositorio]
 
 - Passo 2: Instalar Dependências
