@@ -24,7 +24,7 @@ Os objetivos centrais do projeto incluem:
 
 [Guia de Instalação e Configuração](Guia-de-Instalação-e-Configuração)
 
-[Funcionalidades do Chatbot](https://www.google.com/search?q=link-para-a-pagina-de-funcionalidades)
+[Funcionalidades do ChatBot](Funcionalidades-do-ChatBot)
 
 [Arquitetura e Módulos do Código](https://www.google.com/search?q=link-para-a-pagina-de-arquitetura)
 
