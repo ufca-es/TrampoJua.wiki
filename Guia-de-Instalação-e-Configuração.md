@@ -1,8 +1,7 @@
 Guia de Instalação e Configuração
-Esta seção deve ser um manual prático para que qualquer pessoa consiga rodar o chatbot em sua máquina.
 
 - Passo 1: Clonar o Repositório
- - git clone [link-do-seu-repositorio]
+ - git clone [(https://github.com/ufca-es/TrampoJua.git)]
  - cd [nome-do-repositorio]
 
 - Passo 2: Instalar Dependências
