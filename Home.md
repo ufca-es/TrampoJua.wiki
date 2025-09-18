@@ -22,7 +22,7 @@ Os objetivos centrais do projeto incluem:
 
 Índice da Wiki
 
-[Guia de Instalação e Configuração](https://www.google.com/search?q=link-para-a-pagina-de-instalacao)
+[Guia de Instalação e Configuração](Guia-de-Instalação-e-Configuração)
 
 [Funcionalidades do Chatbot](https://www.google.com/search?q=link-para-a-pagina-de-funcionalidades)
 
