@@ -26,9 +26,9 @@ Os objetivos centrais do projeto incluem:
 
 [Funcionalidades do ChatBot](Funcionalidades-do-ChatBot)
 
-[Arquitetura e Módulos do Código](https://www.google.com/search?q=link-para-a-pagina-de-arquitetura)
+[Arquitetura e Módulos do Código](Arquitetura-e-Módulos-do-Código)
 
-[Guia de Contribuição](https://www.google.com/search?q=link-para-a-pagina-de-contribuicao)
+[Guia de Contribuição](Guia-de-Contribuição)
 
-[FAQ - Perguntas Frequentes](https://www.google.com/search?q=link-para-a-pagina-de-faq)
+[Perguntas Frequentes](Perguntas-Frequentes)
 
