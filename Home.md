@@ -21,6 +21,7 @@ Os objetivos centrais do projeto incluem:
 - Aprender com as interações do usuário para se tornar mais inteligente ao longo do tempo.
 
 Índice da Wiki
+
 [Guia de Instalação e Configuração](https://www.google.com/search?q=link-para-a-pagina-de-instalacao)
 
 [Funcionalidades do Chatbot](https://www.google.com/search?q=link-para-a-pagina-de-funcionalidades)
