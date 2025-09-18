@@ -1,7 +1,8 @@
 Página Inicial: TrampoJuá - Chatbot de Empregos
+
 Bem-vindo(a) à wiki do projeto TrampoJuá! Este documento serve como um guia completo para entender, configurar e contribuir com o nosso assistente de empregos para a cidade de Juazeiro do Norte.
 
-Integrantes do Projeto
+Integrantes do Projeto:
 - Lucas Daniel Dias de Sousa
 - Raimundo Sebastião Pereira Neto
 
@@ -20,15 +21,15 @@ Os objetivos centrais do projeto incluem:
 
 - Aprender com as interações do usuário para se tornar mais inteligente ao longo do tempo.
 
-Índice da Wiki
+Índice da Wiki:
 
-[Guia de Instalação e Configuração](Guia-de-Instalação-e-Configuração)
+ - [Guia de Instalação e Configuração](Guia-de-Instalação-e-Configuração)
 
-[Funcionalidades do ChatBot](Funcionalidades-do-ChatBot)
+ - [Funcionalidades do ChatBot](Funcionalidades-do-ChatBot)
 
-[Arquitetura e Módulos do Código](Arquitetura-e-Módulos-do-Código)
+ - [Arquitetura e Módulos do Código](Arquitetura-e-Módulos-do-Código)
 
-[Guia de Contribuição](Guia-de-Contribuição)
+ - [Guia de Contribuição](Guia-de-Contribuição)
 
-[Perguntas Frequentes](Perguntas-Frequentes)
+ - [Perguntas Frequentes](Perguntas-Frequentes)
 
